@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Quiz</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Cybersecurity Quiz</h2>
+
+  <div id="rules">
+    <label>
+      Name:
+      <input type="text" id="studentName" placeholder="Enter your name" autocomplete="name">
+    </label>
+    <br><br>
+
+    <label>
+      Enrollment Number:
+      <input
+        type="text"
+        id="enrollmentNumber"
+        placeholder="Enter your enrollment no."
+        inputmode="numeric"
+        autocomplete="off"
+        maxlength="20"
+      >
+    </label>
+    <br><br>
+
+    <label>
+      Email ID:
+      <input type="email" id="email" placeholder="Enter your email" autocomplete="email">
+    </label>
+    <br><br>
+
+    <button id="startBtn">Start Quiz</button>
+  </div>
+
+  <div id="quiz" class="hidden">
+    <p id="timer">Time Left: 10:00</p>
+    <form id="quizForm">
+      <div id="questionBox"></div>
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</div>
+
+<script src="./js/script.js"></script>
+</body>
+</html>
